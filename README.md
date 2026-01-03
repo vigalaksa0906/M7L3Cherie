@@ -1,4 +1,5 @@
 # Program Generator Password Acak
+# Ini adalah perubahan dari file readme
 
 Program ini dirancang untuk menghasilkan password acak dengan jumlah karakter yang ditentukan. Password dapat berisi huruf besar dan kecil, angka, dan karakter khusus.
 
